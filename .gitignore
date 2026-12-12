@@ -1,0 +1,4 @@
+# Local-only folders (not deployed)
+_old/
+old-rebrand/
+.claude/

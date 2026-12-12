@@ -1,3 +1,8 @@
 .git
 wrangler.jsonc
 CNAME
+.gitignore
+.assetsignore
+.claude
+_old
+old-rebrand
